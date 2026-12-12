@@ -1,0 +1,14 @@
+/target/
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+dist/
+build/
+*.db
+*.db.lock
+*.egg-info/
+
+# 本机构建重定向（含机器专属绝对路径）；模板见 README「安装与构建」
+.cargo/config.toml

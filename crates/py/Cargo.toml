@@ -1,0 +1,16 @@
+[package]
+name = "fastnosql-py"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+description = "Python bindings for fastnosql-core"
+license = "GPL-3.0-only"
+
+[lib]
+name = "_fastnosql"
+crate-type = ["cdylib"]
+
+[dependencies]
+fastnosql-core = { path = "../core" }
+serde_json = { version = "1.0", features = ["preserve_order"] }
+pyo3 = { version = "0.30", features = ["abi3-py39", "extension-module"] }

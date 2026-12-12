@@ -1,0 +1,13 @@
+[workspace]
+members = ["crates/core", "crates/py"]
+resolver = "2"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+# No panic = "abort": PyO3 turns a panic into a Python exception only when
+# unwinding is available, and an abort would take the interpreter down.
+
+[profile.bench]
+inherits = "release"

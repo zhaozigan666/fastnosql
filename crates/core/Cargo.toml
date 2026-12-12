@@ -1,0 +1,13 @@
+[package]
+name = "fastnosql-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+description = "Append-only document store engine: framed log, sorted indexes, query planner"
+license = "GPL-3.0-only"
+
+[dependencies]
+# preserve_order keeps query IR field order stable; documents use the compact
+# representation in src/value.rs instead of serde_json::Value.
+serde = "1.0"
+serde_json = { version = "1.0", features = ["preserve_order"] }
