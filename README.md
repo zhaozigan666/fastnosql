@@ -1,5 +1,8 @@
 # fastnosql
 
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
+
 Rust 核心 + Python 绑定的轻量文档数据库，API 形状对齐 [TinyDB](https://tinydb.readthedocs.io/)，
 但把存储、查询执行和索引放进 Rust：**Python 侧零第三方运行时依赖**。
 
@@ -132,10 +135,13 @@ db = Database("app.db", mode="disk")       # disk：内存只留 id→(offset,le
 ## 与 TinkPyORM 集成
 
 [TinkPyORM](https://github.com/zhaozigan666/TinkPyORM) v0.14.0 起内置 `fastnosql`
-驱动，可以直接把 fastnosql 当成 ORM 的文档库后端（`type="fastnosql"`）：
+驱动，可以直接把 fastnosql 当成 ORM 的文档库后端（`type="fastnosql"`）。
+
+fastnosql 尚未发布到 PyPI，所以先装本地 wheel（见“安装与构建”）再装驱动：
 
 ```bash
-pip install "tinkpyorm[fastnosql]"     # 或 pip install tinkpyorm fastnosql
+pip install /path/to/fastnosql-0.1.0-cp39-abi3-win_amd64.whl
+pip install "tinkpyorm[fastnosql]" --no-deps
 ```
 
 ```python
