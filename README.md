@@ -1,6 +1,6 @@
 # fastnosql
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
 
 Rust 核心 + Python 绑定的轻量文档数据库，API 形状对齐 [TinyDB](https://tinydb.readthedocs.io/)，
@@ -338,10 +338,9 @@ examples/       快速上手示例
 
 ## 授权协议
 
-本项目以 **GNU General Public License v3.0（GPL-3.0-only）** 发布，全文见
-[LICENSE](LICENSE)。
+本项目以 **MIT License** 发布，全文见 [LICENSE](LICENSE)。
 
-这意味着：你可以自由使用、修改和分发本软件，但**分发衍生作品时必须同样以 GPL-3.0
-开源**，并提供完整源码。若要在闭源产品中使用，需要另行取得商业授权。
+可以自由使用、修改、分发，包括用于闭源商业产品，只需保留版权声明与许可声明。
+软件按“原样”提供，不附带任何担保。
 
-Copyright (C) 2026 fastnosql contributors
+Copyright (c) 2026 fastnosql contributors

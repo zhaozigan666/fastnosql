@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.89"
 description = "Append-only document store engine: framed log, sorted indexes, query planner"
-license = "GPL-3.0-only"
+license = "MIT"
 
 [dependencies]
 # preserve_order keeps query IR field order stable; documents use the compact

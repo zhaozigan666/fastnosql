@@ -8,13 +8,13 @@ version = "0.1.0"
 description = "Rust-backed, dependency-free document store with a TinyDB-shaped Python API"
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "GPL-3.0-only" }
+license = { text = "MIT" }
 keywords = ["database", "nosql", "document-store", "tinydb", "rust"]
 classifiers = [
     "Programming Language :: Rust",
     "Programming Language :: Python :: 3",
     "Topic :: Database",
-    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "License :: OSI Approved :: MIT License",
 ]
 dependencies = []
 
